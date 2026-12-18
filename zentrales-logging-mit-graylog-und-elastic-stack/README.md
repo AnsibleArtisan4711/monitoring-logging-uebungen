@@ -23,6 +23,12 @@ Drei VMs unter **Hyper-V** (Lehrplan): `log01` (Log-Server mit viel RAM), `lin01
 
 Summe 75 Stunden.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): benötigte Werkzeuge für das Labor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ mit der Kennzeichnung ausgeführt oder nicht ausgeführt je Aufgabe.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), den Skripten und Beispieldaten des Moduls und einem Ordner `beispiele/` mit den echten Ausgaben der Läufe. Die Skripte der Module liegen im jeweiligen Modulordner und binden `../lab.sh` ein; `gen_logs.py`, `gelf.py`, `pipeline.py` und `esmodell.py` liegen im Kursordner. Benötigte Pakete (Ubuntu): `rsyslog`, `logrotate`, `jq`, `python3`, `netcat-openbsd`.

@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | Auswertungen mit Python und `jq` auf erfundenen Daten | echt ausgeführt; Daten erfunden | mit echten Logs wiederholen (Datenschutz beachten) |
 | 07 | Warnregeln als Python-Modell mit Sperrzeit und Selbsttest | Modell; Graylog nicht ausgeführt | Ereignisdefinitionen in Graylog anlegen (Menüs nicht bestätigt) |
 | 08 | `logrotate` (auch `-d`), `find -mtime`, Hash-Funktionen in Python, `rsyslog` mit `mmanon`, `sha256sum` | echt im Container ausgeführt; Speicherbedarf als Rechnung | auf `log01` mit echten Datenmengen messen |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte wurden im Cloud-Container (Ubuntu 24.04) erneut ausgeführt; die Ausgaben entsprachen `beispiele/` ohne Abweichung. Im frischen Container mussten `rsyslog` und `logrotate` nachinstalliert werden. Nicht ausgeführt: Graylog, MongoDB, OpenSearch, Elasticsearch, Logstash, Beats, Kibana, Windows-Ereignisprotokolle, Planungs- und Schreibaufgaben. Es wurde keine externe Quelle gelesen; rechtliche Hinweise zu Aufbewahrung und Datenschutz sind nicht geprüft.
