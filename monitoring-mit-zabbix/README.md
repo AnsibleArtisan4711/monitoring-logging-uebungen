@@ -23,6 +23,12 @@ Drei VMs unter **Hyper-V** (Lehrplan): `zbx01` (Zabbix-Server), `lin01` und `win
 
 Summe 75 Stunden.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): Labor und Hilfsfunktion für die API.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), den Skripten und Beispieldaten des Moduls und einem Ordner `beispiele/` mit den echten Ausgaben der Läufe. Die Skripte der Module liegen im jeweiligen Modulordner und binden `../lab.sh` ein; `aufbau-container.sh` beschreibt den Bau von Zabbix aus dem Quellcode. Benötigte Pakete (Ubuntu): `postgresql`, PHP (`php-cli`, `php-pgsql`, `php-bcmath`, `php-mbstring`, `php-gd`, `php-xml`, `php-curl`), `snmp`, `snmpd`, `jq`, `curl`, Bauwerkzeuge und Bibliotheken (siehe `aufbau-container.sh`).

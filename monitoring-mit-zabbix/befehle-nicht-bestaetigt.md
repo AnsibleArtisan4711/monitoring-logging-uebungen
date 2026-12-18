@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | Entdeckungsskript (Bash, JSON), `discoveryrule.create`, Prototypen | echt ausgeführt | mit Dateisystem- und Netzwerkschnittstellen-Entdeckung wiederholen |
 | 07 | Medientyp „Skript“, Aktion, Wartungsfenster (`maintenance.create`), `dashboard.create` | echt ausgeführt; **E-Mail und Browser-Darstellung nicht getestet** | E-Mail-Versand und Dashboard im Browser prüfen |
 | 08 | interne Items, `housekeeping.update`, `pg_dump`, `pg_restore`/`psql`, zweiter Server auf der Kopie | echt im Container ausgeführt; kein systemd | Dienste unter systemd auf `zbx01` einrichten; Neustart testen |
+
+**Nachtrag 18.12.2026:** Die Abschnitte „Schritt für Schritt“ wurden aus den Skripten und den gespeicherten Ausgaben vom Lauf mit Zabbix 7.0.32 abgeleitet und **nicht** neu ausgeführt (kein gebauter Zabbix im Container). Nicht geprüft: Frontend-Menüwege, Paketinstallation, Windows-Agent, SNMPv3, Traps, E-Mail-Versand, Darstellung der Dashboards, Dienste unter systemd, die Bedeutung der Optionen `lifetime_type` und `enabled_lifetime_type`.
