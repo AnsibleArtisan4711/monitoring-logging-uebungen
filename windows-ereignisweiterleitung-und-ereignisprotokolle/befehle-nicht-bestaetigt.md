@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `sha256sum`, Aufbewahrungsfrist, Rotation in Bash | L (Dateien im Container) | für Windows-Protokolle (`wevtutil`, Größenbegrenzung) prüfen |
 | 07 | Syslog-Zeile im RFC-5424-Aufbau | Modell: L; Norm nicht gelesen | mit Syslog-Server und Norm prüfen |
 | 08 | Erkennungsregeln in Python | Modell: L | mit echten Daten prüfen |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte wurden im Cloud-Container (Ubuntu 24.04) erneut ausgeführt; die Ausgaben entsprachen `beispiele/` ohne Abweichung. Nicht ausgeführt: Windows, `wecutil`, `wevtutil`, Windows Event Forwarding, Planungs- und Schreibaufgaben. Der Aufbau des Abonnements in Modul 4 folgt der Microsoft-Dokumentation zu `wecutil`; weitere Aussagen zu Windows sind Fachwissen und nicht bestätigt.
