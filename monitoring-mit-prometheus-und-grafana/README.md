@@ -23,6 +23,12 @@ Zwei Linux-VMs und optional eine Windows-VM unter **Hyper-V** (Lehrplan): `mon01
 
 Summe 75 Stunden.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): Ausstattung für das Monitoring-Labor.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“ mit der Kennzeichnung ausgeführt oder nicht ausgeführt je Aufgabe; Grafana und `windows_exporter` sind ausdrücklich nicht ausgeführt.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), den Skripten und Beispieldaten des Moduls und einem Ordner `beispiele/` mit den echten Ausgaben der Läufe. Die Skripte der Module liegen im jeweiligen Modulordner und binden `../lab.sh` ein; `gen_data.py`, `webhook.py` und `exporter.py` liegen im Kursordner. Benötigte Pakete (Ubuntu): `prometheus`, `prometheus-alertmanager`, `prometheus-node-exporter`, `jq`, `curl`, `python3-yaml` und das Python-Paket `bcrypt` (getestet mit 5.0.0, per `pip` installiert).

@@ -13,3 +13,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | Bereitstellungsdateien (YAML), Dashboard-JSON, `jq`; Panel-Abfragen gegen Prometheus | YAML/JSON/Abfragen echt; **Grafana nicht ausgeführt** | Grafana auf `mon01` installieren (Quelle und Version prüfen), Dateien ablegen, Ergebnis vergleichen |
 | 07 | `promtool tsdb list`, `promtool tsdb analyze`, Recording Rule, Startoptionen für die Aufbewahrung, Schnappschuss, `delete_series`, `clean_tombstones` | echt im Container ausgeführt | Faustwert von 2 Byte je Sample mit echten Daten prüfen |
 | 08 | `/-/healthy`, `/-/ready`, `/-/reload`, `promtool check web-config`, Basic Auth mit bcrypt, Schnappschuss und Wiederherstellung, Abnahmeliste | echt im Container ausgeführt; kein systemd | Dienste unter systemd auf `mon01` einrichten und Neustart testen |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte der Reihe (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, Prometheus 2.45.3, `node_exporter` 1.7.0) erneut ausgeführt. Die Ausgaben stimmten mit `beispiele/` überein; einzige Abweichung war der hostabhängige Wert `node_memory_MemTotal_bytes` (8,413274112e+09 statt 8,413835264e+09). Modul 8 braucht `python3-bcrypt` (ohne das Paket schlägt die Erzeugung des Hashes fehl).
+
+Nicht ausgeführt: Grafana (Provisioning, Dashboards, GUI-Bedienung, Felder und Panel-Typen), `windows_exporter`, `systemctl`, E-Mail-Versand, Hyper-V, Rechnungen der Plattenprognose über die Skriptwerte hinaus.
